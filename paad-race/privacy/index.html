@@ -38,7 +38,7 @@
   <h2>Backup of your progress</h2>
   <p>So progress isn't lost when the game is reinstalled, its data is cleared or you move to a new phone, the game keeps a copy of your progress in Google's Cloud Firestore (part of Firebase), run by Google for us. The copy holds the game's progress only: rivers, stars, coins, floats, upgrades, goals, stickers, records and which tips were seen, plus the app version and the time it was saved. It never holds the player name you typed, your age answer or any contact details. The copy is updated while you play and when the game goes to the background. Information travels over encrypted connections.</p>
   <ul>
-    <li><b>Without signing in</b> (every player under 13, and anyone who doesn't sign in): the copy is stored under a long random key. The game keeps that key in Google's Block Store on your phone, which Android can carry over to a new phone through your phone's own Google backup. The key is not linked to your name or account, and we cannot tell whose copy is whose.</li>
+    <li><b>Without signing in</b> (every player under 13, and anyone who doesn't sign in): the copy is stored under a random key. The game keeps that key in Google's Block Store on your phone, which Android can carry over to a new phone through your phone's own Google backup. The key is not linked to your name or account, and we cannot tell whose copy is whose.</li>
     <li><b>Signed in with Google Play Games</b> (13 and over, optional): the copy is stored under an account the game makes for you in Firebase Authentication, linked to your Play Games player ID. Your Play Games name is shown on your own phone, on the Welcome back page, and is not stored in the copy.</li>
   </ul>
   <p>Android may also include the game's saved progress in your phone's own Google backup, if you have backup turned on in Android settings.</p>
@@ -62,6 +62,9 @@
   <h2>Reward ads (Google AdMob)</h2>
   <p>The game shows an ad only when a player taps a button to watch one for a reward, such as a patch for the float or double coins. There are no pop-up ads between rounds. Every ad request is marked as directed to children and under the age of consent, asks only for general audience (G-rated) ads, and asks for non-personalised ads. The game does not collect the advertising ID. To show an ad and prevent fraud, Google AdMob may process information such as the device's IP address, model and operating system.</p>
 
+  <h2>Updates</h2>
+  <p>To keep the game working, it asks Google Play whether a newer version is out and, if so, shows Google Play's own update screen. It also reads one setting from our Firebase: the oldest version of the game still allowed to play. Nothing about you is sent for this, and you choose when to update unless your version is too old to play.</p>
+
   <h2>Purchases</h2>
   <p>The game does not sell anything at the moment. If purchases are added later, they will go through Google Play Billing, a grown-up check will come before every purchase, and this page will be updated first.</p>
 
@@ -78,6 +81,7 @@
     <tr><td>Google Play Games</td><td>Optional sign-in (13+)</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
     <tr><td>Google Block Store</td><td>Keeps the backup key on your phone</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
     <tr><td>Firebase Crashlytics</td><td>Crash reports</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+    <tr><td>Google Play In-App Updates</td><td>Offers new versions of the game</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
     <tr><td>Google AdMob</td><td>Optional reward ads</td><td><a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></td></tr>
   </table>
   </div>
