@@ -12,19 +12,19 @@
   <header class="brand"><div class="mark">TLW</div><a href="/">TLW Studio</a></header>
 
   <h1>Paad Race Privacy Policy</h1>
-  <p class="muted">Effective 22 December 2026</p>
+  <p class="muted">Effective 24 December 2026</p>
 
-  <p>Paad Race is a game by TLW Studio, an independent developer in India. It is made for players aged 13 and over. Younger players may still come across it, so the game is set up to be safe for them too. This page explains, in plain words, what information the game uses and why.</p>
+  <p>Paad Race is a game by TLW Studio, an independent developer in India. It is made for players aged 13 and over, and it is not meant for children under 13. This page explains, in plain words, what information the game uses and why.</p>
 
   <div class="card">
     <h2>The short version</h2>
     <ul>
       <li>The game never asks for your real name, email, phone number, photos, contacts or location.</li>
-      <li>On first start the game asks for the year you were born. It only remembers whether you are under 13 or 13 and over, never the year, and this stays on your phone.</li>
-      <li>Players under 13 never sign in. Players 13 and over may sign in with Google Play Games so their progress follows them to a new phone. Signing in is optional, and the account can be deleted from inside the game.</li>
+      <li>On first start the game asks for the year you were born. If the answer is under 13, the game stops there: it shows a note that it is for players 13 and over, nothing starts and nothing is collected or sent. The game only remembers which side of 13 the answer fell on, never the year, and this stays on your phone.</li>
+      <li>Players may sign in with Google Play Games so their progress follows them to a new phone. Signing in is optional, and the account can be deleted from inside the game.</li>
       <li>Your progress is saved on your phone, with a backup copy in Google's Firebase so it isn't lost. The copy holds the game's progress only: no name or contact details.</li>
       <li>We use Google's Firebase to learn how the game is played and to fix crashes. It only starts after the age question is answered, and it uses an app ID, not who you are.</li>
-      <li>Ads appear only if you choose to watch one for a reward. They are set up for children: not personalised, and no advertising ID is collected.</li>
+      <li>Ads appear only if you choose to watch one for a reward. They use Google's most restrictive ad settings: not personalised, general-audience ads only, and no advertising ID is collected.</li>
       <li>The game sells nothing at the moment. We do not sell any information.</li>
     </ul>
   </div>
@@ -33,22 +33,23 @@
   <p>The game saves your progress, stars, coins, floats, upgrades, settings and the player name you type in, on your phone. Uninstalling the game, or clearing its data in Android settings, deletes it from the phone.</p>
 
   <h2>The age question</h2>
-  <p>The first time the game starts, it asks for the year you were born, so it knows whether Google Play Games sign-in may be offered. The game keeps only one thing from the answer: under 13, or 13 and over. The year itself is never stored or sent anywhere, and the answer is not included in any backup.</p>
+  <p>The first time the game starts, it asks for the year you were born. The question does not say what age is needed. The game keeps only one thing from the answer: under 13, or 13 and over. The year itself is never stored or sent anywhere, and the answer is not included in any backup.</p>
+  <p>If the answer is under 13, the game closes on that phone: it shows a note that Paad Race is for players 13 and over, and it does not start game statistics, crash reports, ads, sign-in, backups or multiplayer. The question is not asked again; clearing the app's data or reinstalling it resets it.</p>
 
   <h2>Backup of your progress</h2>
   <p>So progress isn't lost when the game is reinstalled, its data is cleared or you move to a new phone, the game keeps a copy of your progress in Google's Cloud Firestore (part of Firebase), run by Google for us. The copy holds the game's progress only: rivers, stars, coins, floats, upgrades, goals, stickers, records and which tips were seen, plus the app version and the time it was saved. It never holds the player name you typed, your age answer or any contact details. The copy is updated while you play and when the game goes to the background. Information travels over encrypted connections.</p>
   <ul>
-    <li><b>Without signing in</b> (every player under 13, and anyone who doesn't sign in): the copy is stored under a random key. The game keeps that key in Google's Block Store on your phone, which Android can carry over to a new phone through your phone's own Google backup. The key is not linked to your name or account, and we cannot tell whose copy is whose.</li>
-    <li><b>Signed in with Google Play Games</b> (13 and over, optional): the copy is stored under an account the game makes for you in Firebase Authentication, linked to your Play Games player ID. Your Play Games name is shown on your own phone, on the Welcome back page, and is not stored in the copy.</li>
+    <li><b>Without signing in</b>: the copy is stored under a random key. The game keeps that key in Google's Block Store on your phone, which Android can carry over to a new phone through your phone's own Google backup. The key is not linked to your name or account, and we cannot tell whose copy is whose.</li>
+    <li><b>Signed in with Google Play Games</b> (optional): the copy is stored under an account the game makes for you in Firebase Authentication, linked to your Play Games player ID. Your Play Games name is shown on your own phone, on the Welcome back page, and is not stored in the copy.</li>
   </ul>
   <p>Android may also include the game's saved progress in your phone's own Google backup, if you have backup turned on in Android settings.</p>
 
-  <h2>Google Play Games sign-in (13 and over)</h2>
-  <p>Players who said they are 13 or over may sign in with Google Play Games, from the first start or later in Settings. Sign-in is optional; the game works the same without it. When you sign in, Google Play Games gives the game your Play Games player ID and gamer name, and the game uses a one-time code from Play Games to make your Firebase account. The game does not receive your email address or your Google account details. Google's own privacy policy covers Google Play Games.</p>
+  <h2>Google Play Games sign-in</h2>
+  <p>Players may sign in with Google Play Games, from the first start or later in Settings. Sign-in is optional; the game works the same without it. When you sign in, Google Play Games gives the game your Play Games player ID and gamer name, and the game uses a one-time code from Play Games to make your Firebase account. The game does not receive your email address or your Google account details. Google's own privacy policy covers Google Play Games.</p>
   <p>You can delete your account at any time: Settings, Profile, <b>Delete my account</b>. This deletes your Firebase account and the progress copy stored under it straight away. The progress on your phone stays until you uninstall the game or clear its data.</p>
 
   <h2>Playing with friends on the same Wi-Fi</h2>
-  <p>When you make or join a room, phones on the same Wi-Fi network talk to each other directly. They share the player name you chose, your rider's look and colour, the float, and what happens in the race, so everyone sees the same game. This stays on your local network and does not pass through our servers. There is no chat. We suggest children use a nickname, not their real name.</p>
+  <p>When you make or join a room, phones on the same Wi-Fi network talk to each other directly. They share the player name you chose, your rider's look and colour, the float, and what happens in the race, so everyone sees the same game. This stays on your local network and does not pass through our servers. There is no chat. We suggest using a nickname, not your real name.</p>
 
   <h2>Game statistics and crash reports (Firebase)</h2>
   <p>To make the game better, we use Google Analytics for Firebase and Firebase Crashlytics, run by Google. Nothing is collected before the age question on first start is answered; after that they collect:</p>
@@ -60,16 +61,16 @@
   <p>This information is not linked to your name or any account. Advertising ID collection, ad personalisation and the sharing of analytics for advertising are switched off. Google processes this information for us as a service provider. Statistics are kept only as long as our Firebase settings allow, and then deleted automatically.</p>
 
   <h2>Reward ads (Google AdMob)</h2>
-  <p>The game shows an ad only when a player taps a button to watch one for a reward, such as a patch for the float or double coins. There are no pop-up ads between rounds. Every ad request is marked as directed to children and under the age of consent, asks only for general audience (G-rated) ads, and asks for non-personalised ads. The game does not collect the advertising ID. To show an ad and prevent fraud, Google AdMob may process information such as the device's IP address, model and operating system.</p>
+  <p>The game shows an ad only when a player taps a button to watch one for a reward, such as a patch for the float or double coins. There are no pop-up ads between rounds. Every ad request asks for non-personalised ads and general-audience (G-rated) ads only, and uses Google's most restrictive settings (child-directed and under-the-age-of-consent treatment) for every player, so nobody gets personalised ads. The game does not collect the advertising ID. To show an ad, measure it and prevent fraud, the Google Mobile Ads SDK collects and shares with Google information such as the device's IP address (which gives an approximate location), app interactions such as ad views and taps, diagnostics, and device identifiers such as the app set ID.</p>
 
   <h2>Updates</h2>
   <p>To keep the game working, it asks Google Play whether a newer version is out and, if so, shows Google Play's own update screen. It also reads one setting from our Firebase: the oldest version of the game still allowed to play. Nothing about you is sent for this, and you choose when to update unless your version is too old to play.</p>
 
   <h2>Purchases</h2>
-  <p>The game does not sell anything at the moment. If purchases are added later, they will go through Google Play Billing, a grown-up check will come before every purchase, and this page will be updated first.</p>
+  <p>The game does not sell anything at the moment. If purchases are added later, they will go through Google Play Billing, and this page will be updated first.</p>
 
   <h2>Children</h2>
-  <p>Paad Race is made for players aged 13 and over, but it stays safe for anyone younger who plays it. We do not knowingly collect personal information from children. Every player, whatever their age, gets ads set up for children (not personalised, G-rated, no advertising ID). Players under 13 cannot sign in, the backup copy holds no name or contact details, there is no chat or link to social media, and the privacy policy link inside the game is behind a grown-up check. If you are a parent and have a question or concern, please email us.</p>
+  <p>Paad Race is made for players aged 13 and over and is not directed to children under 13. We do not knowingly collect personal information from children under 13. A player who gives a birth year under 13 is stopped at the age question, and nothing is collected or sent from that phone. If you believe a child under 13 has used the game and data was collected, please email us and we will delete it.</p>
 
   <h2>Services we use</h2>
   <div class="table">
@@ -77,8 +78,8 @@
     <tr><th>Service</th><th>What for</th><th>Their privacy policy</th></tr>
     <tr><td>Google Analytics for Firebase</td><td>Game statistics</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
     <tr><td>Cloud Firestore (Firebase)</td><td>Backup copy of progress</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
-    <tr><td>Firebase Authentication</td><td>Account for players who sign in (13+)</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
-    <tr><td>Google Play Games</td><td>Optional sign-in (13+)</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+    <tr><td>Firebase Authentication</td><td>Account for players who sign in</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
+    <tr><td>Google Play Games</td><td>Optional sign-in</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
     <tr><td>Google Block Store</td><td>Keeps the backup key on your phone</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
     <tr><td>Firebase Crashlytics</td><td>Crash reports</td><td><a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></td></tr>
     <tr><td>Google Play In-App Updates</td><td>Offers new versions of the game</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
